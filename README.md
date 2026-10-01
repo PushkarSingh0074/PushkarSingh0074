@@ -1,0 +1,86 @@
+<!-- Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Pushkar%20Singh&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Data%20Science&descSize=20&descAlignY=60&animation=fadeIn" alt="Pushkar Singh"/>
+
+<div align="center">
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=640&lines=Building+voice-first+AI+agents;Computer+vision+%E2%80%A2+Speech+%E2%80%A2+LLMs;PyTorch+%E2%80%A2+FastAPI+%E2%80%A2+Cloud+Run;B.Tech+CSE+(Data+Science)+'27" alt="Typing SVG"/></a>
+
+<a href="https://www.linkedin.com/in/pushkar-singh-048458285/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://pushkarsingh0074.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:hks20071979@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=PushkarSingh0074&style=for-the-badge&color=6D28D9&label=Profile+views" alt="Profile views"/>
+
+</div>
+
+---
+
+### 🧠 About me
+
+```python
+class Pushkar:
+    role      = "AI / ML Engineer"
+    education = "B.Tech CSE (Data Science) @ Galgotias College, 2027"
+    focus     = ["Computer Vision", "Speech AI", "LLM Agents", "MLOps"]
+    building  = ["Harvey: local-first voice AI agent",
+                 "VisionAssist: multi-model vision platform on Cloud Run GPUs"]
+    certified = ["CS50 AI (Harvard)", "OCI AI Foundations (Oracle)",
+                 "Introduction to Modern AI (Cisco)"]
+```
+
+---
+
+### 🛠️ Tech stack
+
+<div align="center">
+
+**AI / ML**<br/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn&theme=dark" alt="AI/ML"/>
+
+**Backend & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mongodb,prisma,gcp,vercel&theme=dark" alt="Backend and cloud"/>
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind&theme=dark" alt="Frontend"/>
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,java&theme=dark" alt="Tools"/>
+
+</div>
+
+---
+
+### 🚀 Featured projects
+
+<div align="center">
+
+<a href="https://github.com/PushkarSingh0074/Harvey-AI-Agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=Harvey-AI-Agent&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Harvey AI Agent"/></a>
+<a href="https://github.com/PushkarSingh0074/Vision-Assist-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=Vision-Assist-AI&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="VisionAssist AI"/></a>
+<a href="https://github.com/PushkarSingh0074/genesis-prep-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=genesis-prep-ai&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Genesis Prep AI"/></a>
+<a href="https://github.com/PushkarSingh0074/Portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=Portfolio&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Portfolio"/></a>
+
+</div>
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🎙️ **[Harvey](https://github.com/PushkarSingh0074/Harvey-AI-Agent)** | Local-first voice agent for Windows with 141 capabilities. Wake word, speech-to-text, speaker verification and TTS all run on-device | Python · llama.cpp · Qwen3 · Parakeet · Kokoro |
+| 👁️ **[VisionAssist AI](https://github.com/PushkarSingh0074/Vision-Assist-AI)** | Voice-first assistant that reads text, finds objects and describes scenes for blind and low-vision users | PyTorch · YOLOv8 · Florence-2 · FastAPI · Cloud Run L4 |
+| 🎯 **[Genesis Prep AI](https://github.com/PushkarSingh0074/genesis-prep-ai)** | AI interview prep with voice interviews, resume analysis and performance tracking | JavaScript · LLMs |
+| 📝 **[InkWell](https://github.com/PushkarSingh0074/InkWell-Blog-Platform)** · 🛒 **[ShopNest](https://github.com/PushkarSingh0074/ShopNest-ECommerce)** · ✅ **[TaskFlow](https://github.com/PushkarSingh0074/TaskFlow-Task-Manager)** | Full-stack web apps: blogging, e-commerce and task management | React · Node.js · Express · MongoDB |
+
+---
+
+### 📊 GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=PushkarSingh0074&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PushkarSingh0074&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=PushkarSingh0074&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PushkarSingh0074&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution graph"/>
+
+</div>
+
+<!-- Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt=""/>
