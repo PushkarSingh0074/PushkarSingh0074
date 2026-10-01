@@ -78,8 +78,6 @@ class Pushkar:
 
 <img src="https://streak-stats.demolab.com?user=PushkarSingh0074&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PushkarSingh0074&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution graph"/>
-
 </div>
 
 <!-- Footer -->
