@@ -21,7 +21,7 @@ class Pushkar:
     role      = "AI / ML Engineer"
     education = "B.Tech CSE (Data Science) @ Galgotias College, 2027"
     focus     = ["Computer Vision", "Speech AI", "LLM Agents", "MLOps"]
-    building  = ["Harvey: local-first voice AI agent",
+    building  = ["Harvey: AI assistant across cloud, PC and phone (+ Cora)",
                  "VisionAssist: multi-model vision platform on Cloud Run GPUs"]
     certified = ["CS50 AI (Harvard)", "OCI AI Foundations (Oracle)",
                  "Introduction to Modern AI (Cisco)"]
@@ -53,7 +53,7 @@ class Pushkar:
 
 <div align="center">
 
-<a href="https://github.com/PushkarSingh0074/Harvey-AI-Agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=Harvey-AI-Agent&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Harvey AI Agent"/></a>
+<a href="https://github.com/PushkarSingh0074/Harvey"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=Harvey&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Harvey AI Agent"/></a>
 <a href="https://github.com/PushkarSingh0074/Vision-Assist-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=Vision-Assist-AI&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="VisionAssist AI"/></a>
 <a href="https://github.com/PushkarSingh0074/genesis-prep-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=genesis-prep-ai&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Genesis Prep AI"/></a>
 <a href="https://github.com/PushkarSingh0074/Portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=Portfolio&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Portfolio"/></a>
@@ -62,7 +62,7 @@ class Pushkar:
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🎙️ **[Harvey](https://github.com/PushkarSingh0074/Harvey-AI-Agent)** | Local-first voice agent for Windows with 141 capabilities. Wake word, speech-to-text, speaker verification and TTS all run on-device | Python · llama.cpp · Qwen3 · Parakeet · Kokoro |
+| 🎙️ **[Harvey](https://github.com/PushkarSingh0074/Harvey)** · [live demo](https://harvey-demo.cora-worker.workers.dev) | Personal AI assistant across the cloud, the PC and the phone: voice, music, reminders, mail and PC control with approvals; Cora is its assistant for study and interview practice. Runs on free tiers | TypeScript · Cloudflare Workers · React · Tauri · Android · Python |
 | 👁️ **[VisionAssist AI](https://github.com/PushkarSingh0074/Vision-Assist-AI)** | Voice-first assistant that reads text, finds objects and describes scenes for blind and low-vision users | PyTorch · YOLOv8 · Florence-2 · FastAPI · Cloud Run L4 |
 | 🎯 **[Genesis Prep AI](https://github.com/PushkarSingh0074/genesis-prep-ai)** | AI interview prep with voice interviews, resume analysis and performance tracking | JavaScript · LLMs |
 | 📝 **[InkWell](https://github.com/PushkarSingh0074/InkWell-Blog-Platform)** · 🛒 **[ShopNest](https://github.com/PushkarSingh0074/ShopNest-ECommerce)** · ✅ **[TaskFlow](https://github.com/PushkarSingh0074/TaskFlow-Task-Manager)** | Full-stack web apps: blogging, e-commerce and task management | React · Node.js · Express · MongoDB |
