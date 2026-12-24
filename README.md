@@ -21,8 +21,9 @@ class Pushkar:
     role      = "AI / ML Engineer"
     education = "B.Tech CSE (Data Science) @ Galgotias College, 2027"
     focus     = ["Computer Vision", "Speech AI", "LLM Agents", "MLOps"]
-    building  = ["Harvey: AI assistant across cloud, PC and phone (+ Cora)",
-                 "VisionAssist: multi-model vision platform on Cloud Run GPUs"]
+    building  = ["PrepPilot: free exam-prep app with a RAG tutor that cites its sources",
+                 "Harvey: AI assistant across cloud, PC and phone (+ Cora)",
+                 "VisionAssist: voice-first vision assistant on Cloud Run GPUs"]
     certified = ["CS50 AI (Harvard)", "OCI AI Foundations (Oracle)",
                  "Introduction to Modern AI (Cisco)"]
 ```
@@ -53,6 +54,7 @@ class Pushkar:
 
 <div align="center">
 
+<a href="https://github.com/PushkarSingh0074/preppilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=preppilot&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="PrepPilot"/></a>
 <a href="https://github.com/PushkarSingh0074/Harvey"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=Harvey&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Harvey AI Agent"/></a>
 <a href="https://github.com/PushkarSingh0074/Vision-Assist-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=Vision-Assist-AI&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="VisionAssist AI"/></a>
 <a href="https://github.com/PushkarSingh0074/genesis-prep-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=PushkarSingh0074&repo=genesis-prep-ai&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Genesis Prep AI"/></a>
@@ -62,9 +64,10 @@ class Pushkar:
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🎙️ **[Harvey](https://github.com/PushkarSingh0074/Harvey)** · [live demo](https://harvey-demo.cora-worker.workers.dev) | Personal AI assistant across the cloud, the PC and the phone: voice, music, reminders, mail, exams and PC control with approvals, plus an Offline switch that runs it fully on the PC and syncs back. Cora ([demo](https://cora-demo.cora-worker.workers.dev) · [showcase](https://github.com/PushkarSingh0074/Cora)) is its assistant for interview practice and website health. Both demos are open to anyone. Runs on free tiers | TypeScript · Cloudflare Workers · React · Tauri · Android · Python |
-| 👁️ **[VisionAssist AI](https://github.com/PushkarSingh0074/Vision-Assist-AI)** | Voice-first assistant that reads text, finds objects and describes scenes for blind and low-vision users | PyTorch · YOLOv8 · Florence-2 · FastAPI · Cloud Run L4 |
-| 🎯 **[Genesis Prep AI](https://github.com/PushkarSingh0074/genesis-prep-ai)** | AI interview prep with voice interviews, resume analysis and performance tracking | JavaScript · LLMs |
+| 🧭 **[PrepPilot](https://github.com/PushkarSingh0074/preppilot)** · [live app](https://mypreppilot.in) | Free exam-prep app in Hindi and English: official past papers, notes, mock tests, a study planner and an AI tutor that answers only from the notes and shows the page it used, or says "not in your notes". Source private, available on request | Next.js · FastAPI · Supabase (Postgres + pgvector) · multilingual-e5 · Groq |
+| 🎙️ **[Harvey](https://github.com/PushkarSingh0074/Harvey)** · [live demo](https://harvey-demo.cora-worker.workers.dev) | Personal AI assistant across the cloud, the PC and the phone: 52 agent tools and 83 native PC actions for voice, music, reminders, mail, exams and PC control, with approvals before risky actions, plus an Offline switch that runs it fully on the PC and syncs back. Cora ([demo](https://cora-demo.cora-worker.workers.dev) · [showcase](https://github.com/PushkarSingh0074/Cora)), its sub-agent, runs spoken mock interviews with a coach and a strict report card. Both demos are open to anyone (10 minutes, 50 requests a visit). Runs on free tiers at ₹0 | TypeScript · Cloudflare Workers · React · Tauri · Android · Python |
+| 👁️ **[VisionAssist AI](https://github.com/PushkarSingh0074/Vision-Assist-AI)** | Voice-first assistant that reads text, finds objects and describes scenes for blind and low-vision users. A trained image router and document classifier on an L4 GPU, or free cloud vision models. Demo and source on request | PyTorch · EfficientNet-B3 · YOLOv8 · Florence-2 · PaddleOCR · FastAPI · Cloud Run L4 |
+| 🎯 **[Genesis Prep AI](https://github.com/PushkarSingh0074/genesis-prep-ai)** | AI interview practice by voice or text, with resume ATS analysis, speech measures and scored reports · [live app](https://genesis-prep-ai-2.onrender.com) | Gemini · React · Node.js · Express · MongoDB |
 | 📝 **[InkWell](https://github.com/PushkarSingh0074/InkWell-Blog-Platform)** · 🛒 **[ShopNest](https://github.com/PushkarSingh0074/ShopNest-ECommerce)** · ✅ **[TaskFlow](https://github.com/PushkarSingh0074/TaskFlow-Task-Manager)** | Full-stack web apps: blogging, e-commerce and task management | React · Node.js · Express · MongoDB |
 
 ---
